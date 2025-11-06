@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">SilviaMarchena</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#artists">Artists</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Parallax -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title neon-text">Animación para <span class="neon-cyan">Principiantes</span></h1>
+      <p class="hero-subtitle">High-fashion makeup artistry for the bold and beautiful</p>
+      <button class="neon-button">BOOK NOW</button>
+    </div>
+  </section>
+
+    <!-- Instagram Feed -->
+<section class="instagram-section">
+    <h2 class="section-title">LATEST <span class="neon-pink">LOOKS</span></h2>
+    <div class="instagram-feed" id="instagramFeed">
+        <!-- Images will be populated by JavaScript -->
+    </div>
+    <a href="https://www.instagram.com" target="_blank" class="instagram-link">FOLLOW @LUMINA_STUDIO</a>
+</section>
+
+    <!-- Portfolio Grid -->
+<section id="portfolio" class="portfolio">
+    <h2 class="section-title">OUR <span class="neon-cyan">PORTFOLIO</span></h2>
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="editorial">EDITORIAL</button>
+        <button class="filter-btn" data-filter="bridal">BRIDAL</button>
+        <button class="filter-btn" data-filter="celebrity">CELEBRITY</button>
+        <button class="filter-btn" data-filter="fantasy">FANTASY</button>
+    </div>
+    <div class="portfolio-grid">
+        <!-- Portfolio items will be added by JavaScript -->
+    </div>
+</section>
+
+    <!-- Services with Parallax -->
+    <section id="services" class="services-section">
+        <div class="services-overlay"></div>
+        <div class="services-content">
+            <h2 class="section-title">SIGNATURE <span class="neon-pink">SERVICES</span></h2>
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-camera-retro"></i>
+                    </div>
+                    <h3>EDITORIAL MAKEUP</h3>
+                    <p class="price">$250+</p>
+                    <p class="service-description">Professional makeup for photoshoots, magazines, and fashion shows</p>
+                    <button class="service-btn">BOOK NOW</button>
+                </div>
+                
+                <!-- Service Card 2 (Popular) -->
+                <div class="service-card popular">
+                    <div class="popular-tag">MOST POPULAR</div>
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>BRIDAL PACKAGE</h3>
+                    <p class="price">$350+</p>
+                    <p class="service-description">Complete bridal makeup with trial session and touch-up kit</p>
+                    <button class="service-btn">BOOK NOW</button>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>CELEBRITY STYLING</h3>
+                    <p class="price">$500+</p>
+                    <p class="service-description">Red carpet and special event makeup with personal consultation</p>
+                    <button class="service-btn">BOOK NOW</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artists Section -->
+<section id="artists" class="artists-section">
+    <h2 class="section-title">MEET OUR <span class="neon-cyan">ARTISTS</span></h2>
+    <div class="artists-container">
+        <!-- Artist 1 -->
+        <div class="artist-card">
+            <div class="artist-image-container">
+                <div class="artist-image" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80')"></div>
+            </div>
+            <h3 class="artist-name">ALEXA RAY</h3>
+            <div class="artist-skills">
+                <div class="skill">
+                    <span class="skill-name">Editorial</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-level="95"></div>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">Bridal</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-level="90"></div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Artist 2 -->
+        <div class="artist-card">
+            <div class="artist-image-container">
+                <div class="artist-image" style="background-image: url('https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80')"></div>
+            </div>
+            <h3 class="artist-name">MARCO VELTI</h3>
+            <div class="artist-skills">
+                <div class="skill">
+                    <span class="skill-name">Celebrity</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-level="98"></div>
+                        <span class="skill-percent">98%</span>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">Fantasy</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-level="85"></div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Artist 3 -->
+        <div class="artist-card">
+            <div class="artist-image-container">
+                <div class="artist-image" style="background-image: url('https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80')"></div>
+            </div>
+            <h3 class="artist-name">JASMINE LEE</h3>
+            <div class="artist-skills">
+                <div class="skill">
+                    <span class="skill-name">Bridal</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-level="97"></div>
+                        <span class="skill-percent">97%</span>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">Editorial</span>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-level="88"></div>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+<section id="contact" class="contact-section">
+    <h2 class="section-title">GET IN <span class="neon-pink">TOUCH</span></h2>
+    <div class="contact-container">
+        <!-- Contact Information -->
+        <div class="contact-info">
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt neon-cyan"></i>
+                <p>123 Glamour Ave, Fashion District</p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-phone neon-cyan"></i>
+                <p>(555) 123-4567</p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-envelope neon-cyan"></i>
+                <p>bookings@luminastudio.com</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+            </div>
+        </div>
+        
+        <!-- Contact Form -->
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="neon-button">SEND MESSAGE</button>
+        </form>
+    </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h3 class="footer-logo">LUMINA</h3>
+            <p class="footer-tagline">Redefining beauty with bold, high-fashion makeup artistry</p>
+            <div class="footer-social">
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-pinterest"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-links">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#artists">Artists</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-contact">
+            <h4 class="footer-heading">Contact Us</h4>
+            <ul>
+                <li><i class="fas fa-map-marker-alt"></i> 123 Glamour Ave, Fashion District</li>
+                <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                <li><i class="fas fa-envelope"></i> bookings@luminastudio.com</li>
+                <li><i class="fas fa-clock"></i> Mon-Sat: 9AM - 8PM</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2023 Lumina Makeup Studio. All rights reserved.</p>
+    </div>
+</footer>
+
+    <!-- Live Chat Widget -->
+    <div class="chat-container">
+        <div class="chat-header">
+            <span>LUMINA BEAUTY ADVISOR</span>
+            <button class="close-chat"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot">
+                <p>Hello gorgeous! 💖 How can I help you today?</p>
+            </div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="userInput" placeholder="Type your message...">
+            <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+        </div>
+        <div class="quick-replies">
+            <button class="quick-reply">Book Appointment</button>
+            <button class="quick-reply">Makeup Advice</button>
+            <button class="quick-reply">Pricing</button>
+        </div>
+    </div>
+    <div class="chat-toggle">
+        <i class="fas fa-comment-dots"></i>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+</html>
